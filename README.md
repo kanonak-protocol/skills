@@ -32,4 +32,4 @@ install command above names one.
 
 ## License
 
-Apache-2.0
+[Apache-2.0](LICENSE)
